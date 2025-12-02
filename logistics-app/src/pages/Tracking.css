@@ -1,0 +1,76 @@
+.tracking-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.shipment-selector {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.shipment-selector label {
+  font-weight: 500;
+}
+
+.shipment-selector input {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  min-width: 200px;
+}
+
+.shipment-selector button {
+  background-color: #1877F2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.tracking-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.details-and-history {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.shipment-details,
+.shipment-history {
+  background-color: #FFFFFF;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.shipment-details h3,
+.shipment-history h3 {
+  margin-top: 0;
+}
+
+.shipment-history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.shipment-history li {
+  padding: 12px 0;
+  border-bottom: 1px solid #F0F2F5;
+}
+
+.shipment-history li:last-child {
+  border-bottom: none;
+}
+
+.shipment-history .date {
+  color: #65676B;
+  font-size: 0.9rem;
+}

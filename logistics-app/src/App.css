@@ -1,0 +1,43 @@
+html, body, #root, .app-container {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #F0F2F5;
+  color: #050505;
+}
+
+.nav {
+  background-color: #FFFFFF;
+  padding: 16px 24px;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+}
+
+.nav a {
+  color: #65676B;
+  margin-right: 24px;
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.nav a svg {
+  margin-right: 8px;
+}
+
+.nav a.active {
+  color: #1877F2;
+  border-bottom: 2px solid #1877F2;
+  padding-bottom: 14px;
+}
+
+.content {
+  padding: 24px;
+}
+
+.content h1 {
+  margin-bottom: 24px;
+}

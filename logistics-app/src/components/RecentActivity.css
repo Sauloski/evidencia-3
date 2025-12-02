@@ -1,0 +1,22 @@
+.recent-activity-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.recent-activity-container li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #F0F2F5;
+}
+
+.recent-activity-container li:last-child {
+  border-bottom: none;
+}
+
+.recent-activity-container .date {
+  color: #65676B;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,57 @@
+{
+  "shipments": [
+    {
+      "id": "S001",
+      "origin": "New York, USA",
+      "destination": "Los Angeles, USA",
+      "cargo": "Electronics",
+      "status": "In Transit",
+      "eta": "2025-12-10",
+      "createdAt": "2025-11-28",
+      "latitude": 40.7128,
+      "longitude": -74.0060,
+      "history": [
+        { "status": "Pending", "location": "New York, USA", "date": "2025-11-28" },
+        { "status": "In Transit", "location": "Chicago, USA", "date": "2025-11-29" }
+      ]
+    },
+    {
+      "id": "S002",
+      "origin": "London, UK",
+      "destination": "Paris, France",
+      "cargo": "Clothing",
+      "status": "Delivered",
+      "eta": "2025-12-01",
+      "createdAt": "2025-11-25",
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "history": [
+        { "status": "Pending", "location": "London, UK", "date": "2025-11-25" },
+        { "status": "In Transit", "location": "Dover, UK", "date": "2025-11-26" },
+        { "status": "Delivered", "location": "Paris, France", "date": "2025-12-01" }
+      ]
+    },
+    {
+      "id": "S003",
+      "origin": "Tokyo, Japan",
+      "destination": "Shanghai, China",
+      "cargo": "Machinery",
+      "status": "Pending",
+      "eta": "2025-12-15",
+      "createdAt": "2025-11-20",
+      "latitude": 35.6895,
+      "longitude": 139.6917,
+      "history": [
+        { "status": "Pending", "location": "Tokyo, Japan", "date": "2025-11-20" }
+      ]
+    },
+    {
+      "id": "S1764701224624",
+      "origin": "mexico",
+      "destination": "new york",
+      "cargo": "tacos",
+      "status": "In Transit",
+      "eta": "2025-12-03"
+    }
+  ]
+}
